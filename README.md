@@ -18,7 +18,7 @@ Save a PDF manually using the résumé page's Print / save as PDF button. Dropbo
 
 - `resume.md`: sole source of résumé content.
 - `index.template.html`: website layout; experience shows company, title, dates only; all experience visible.
-- `projects.json`: featured project data; Astra Air first, then Old Man United.
+- `projects.json`: featured project data; PrismRAG first, then Astra Air and Old Man United.
 - `styles.css` / `site.js`: website styling and behavior.
 - `render_resume.py` / `resume.css`: printable layout modeled on Dropbox Current.
 - `build.py`: generates `index.html` and `resume.html`; do not edit generated files.
@@ -29,3 +29,5 @@ Suggested prompt: “Read AGENTS.md. Update resume.md with [changes], regenerate
 No dependencies, APIs, model charges, Dropbox synchronization, or automatic publishing. Public repository and GitHub Pages publication were approved on November 15, 2026. Domain DNS is configured separately.
 
 Chatbot demo media: assets/chatbot, copied from arod7533/GradioChatBot commit 428f142acb5726e4226703c32fa9f1dd69defebc (owner arod7533). Video playback is static; no model inference is hosted or called.
+
+PrismRAG media in assets/prismrag is pinned to repository commit 04313280aa97891ae68e54040a618b8cd6e42763. The 20-second recording uses synthetic data and shortens waiting time.

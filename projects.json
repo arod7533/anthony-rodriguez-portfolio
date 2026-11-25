@@ -1,7 +1,26 @@
 [
   {
+    "title": "PrismRAG · Local RAG Evaluation Lab",
+    "label": "LATEST PROJECT / RETRIEVAL-AUGMENTED GENERATION",
+    "description": "A local RAG application built with LangChain, Ollama, Chroma, and Gradio. Ask questions about a fictional company and inspect cited answers alongside retrieved source passages, backed by persistent vector search.",
+    "details": "Automatic measurements combine retrieval benchmarks across 20 labeled questions with model-estimated answer quality. Watch the 20-second app recording; waiting time is shortened. Synthetic data, local inference, and no live backend exposed on this site.",
+    "tags": [
+      "Python",
+      "LangChain",
+      "RAG",
+      "Chroma",
+      "Ollama",
+      "Gradio"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/arod7533/prismrag",
+    "video": "assets/prismrag/demo-0431328.mp4",
+    "poster": "assets/prismrag/poster-0431328.jpg",
+    "videoCaption": "20-second recorded demo · Waiting time shortened · Synthetic data"
+  },
+  {
     "title": "Astra Air · Local AI Travel Assistant",
-    "label": "FEATURED PROJECT / AGENTIC AI",
+    "label": "ALSO BUILT / AGENTIC AI",
     "description": "A local airline-support demo built with Gradio, Ollama, and Qwen 3.5. The assistant selects read-only tools to search flights, look up a reservation, check flight status, and explain baggage rules using a fictional SQLite dataset.",
     "details": "Watch the 73-second walkthrough of multi-tool questions, visible tool results, and a declined cancellation. Recorded at 1.4× speed. Fictional demo data only; no real bookings, payments, or external inference API.",
     "tags": [
