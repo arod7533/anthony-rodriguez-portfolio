@@ -6,7 +6,7 @@ This repository is the ONLY working source for résumé and website. Edit resume
 ## Update workflow
 Read README. Edit resume.md, run `python3 build.py`, preview locally, report changes. `python3 dev.py` optionally watches source files and regenerates on save. It does not publish. Preserve Markdown section headings, employer/tab/date format, and role lines. Do not edit generated index.html or resume.html directly.
 
-Both homepage and printable résumé derive from resume.md. Homepage roles show company, title, and dates ONLY—no summaries, bullet lists, or environment details. All employers and roles are visible; do not hide earlier experience. Full résumé keeps all details. No Key Accomplishments label. No homepage highlight markers needed.
+Both homepage and printable résumé derive from resume.md. Homepage roles show company, title, dates, and concise overview summaries derived from resume.md. Give Function Health and NextEra additional context from the BodySpec and labor-savings bullets respectively. Do not reproduce full bullet lists or environment details. All employers and roles are visible; do not hide earlier experience. Full résumé keeps all details. No Key Accomplishments label. No homepage highlight markers needed.
 
 Layout: index.template.html. Website style/behavior: styles.css, site.js. Featured apps: projects.json. Print renderer: render_resume.py, resume.css. Print layout follows Dropbox Current: centered name/contact, blue section headings, compact spacing, company/title and aligned dates, two pages with AI Squared starting page two. Recheck overflow after content changes; allow layout adjustments rather than clipping content.
 
@@ -30,3 +30,5 @@ Astra Air is a fictional airline-support demo with read-only SQLite tools. Lates
 User requested NextEra/EverBright as ONE Senior Software Development Engineer role across June 2024–July 2026, with no SDE II or promotion subdates in either view. Function Health bullet text has no inline bold emphasis; preserve consistent plain bullet text.
 
 PrismRAG content and media verified against README at commit 04313280aa97891ae68e54040a618b8cd6e42763. Video/poster stored in assets/prismrag. 20-second recording shortens waiting time; never describe it as a speed benchmark. Data is synthetic. Retrieval scores are labeled-development-set benchmarks; answer-quality scores are local model estimates, not proven overall accuracy. Use recorded demos, no public inference endpoint.
+
+Training updated December 10, 2026: AI Engineer Core Track, Ed Donner is completed; AI Engineer Agentic Track is in progress. Keep these as training, not certifications.

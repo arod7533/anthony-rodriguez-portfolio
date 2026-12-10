@@ -17,7 +17,7 @@ Save a PDF manually using the résumé page's Print / save as PDF button. Dropbo
 ## Files
 
 - `resume.md`: sole source of résumé content.
-- `index.template.html`: website layout; experience shows company, title, dates only; all experience visible.
+- `index.template.html`: website layout; experience shows company, title, dates, and concise summaries; all experience visible.
 - `projects.json`: featured project data; PrismRAG first, then Astra Air and Old Man United.
 - `styles.css` / `site.js`: website styling and behavior.
 - `render_resume.py` / `resume.css`: printable layout modeled on Dropbox Current.

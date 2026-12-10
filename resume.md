@@ -20,7 +20,7 @@ arod7533@gmail.com  |  linkedin.com/in/arod7533  |  github.com/arod7533  |  anth
 
 **AI Development Tools:** Cursor, Copilot, Claude, Windsurf
 
-**Training:** AI Engineer Core Track (in progress), covering LLM engineering, RAG pipelines, and agents.
+**Training:** AI Engineer Core Track, Ed Donner — Completed; AI Engineer Agentic Track — In progress.
 
 **EXPERIENCE**
 

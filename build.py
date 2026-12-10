@@ -50,10 +50,20 @@ for i,match in enumerate(starts):
     role=role_match.group(1) if role_match else ''
     if role_match: body=body[role_match.end():].strip()
     if i==0: current_role=plain(role);current_company=company
-    # Every position is visible; descriptions remain exclusive to the full résumé.
+    # Every position remains visible, with a concise summary drawn from the résumé.
     roles = re.findall(r'^\*\*\*(.+?)\*\*\*', experience[match.end():starts[i+1].start() if i+1<len(starts) else len(experience)], re.M)
     role_html = homepage_roles(roles)
-    articles.append('<article><div class="time">'+html.escape(compact_dates(dates))+'</div><div><h3>'+inline(company)+'</h3>'+role_html+'</div></article>')
+    # Use the overview paragraphs as the shared source for homepage summaries.
+    paragraphs = re.split(r'\n\s*\n', body)
+    overviews = [p.strip().strip('*') for p in paragraphs
+                 if p.strip() and not p.startswith(('* ', '**'))]
+    summary_text = ' '.join(overviews)
+    if company == 'Function Health':
+        summary_text += ' ' + next((p[2:] for p in paragraphs if p.startswith('* Leading delivery of the BodySpec')), '')
+    elif company == 'NextEra Energy (EverBright)':
+        summary_text += ' ' + next((p[2:] for p in paragraphs if p.startswith('* Automated manual operations')), '')
+    summary_html = '<p class="role-summary">'+inline(summary_text)+'</p>' if summary_text else ''
+    articles.append('<article><div class="time">'+html.escape(compact_dates(dates))+'</div><div><h3>'+inline(company)+'</h3>'+role_html+summary_html+'</div></article>')
 timeline='<div class="timeline">'+''.join(articles)+'</div>'
 skills = content['SKILLS & TRAINING'].strip()
 training=re.search(r'^\*\*Training:\*\*\s*(.+)$',skills,re.M)
