@@ -4,7 +4,7 @@ arod7533@gmail.com  |  linkedin.com/in/arod7533  |  github.com/arod7533  |  anth
 
 **PROFESSIONAL SUMMARY**
 
-**Senior Software Engineer** with 8+ years building software across healthcare, financial services, and energy. Experienced in full-stack development, backend services, and cloud architecture on AWS and Azure. Lead projects from requirements through delivery and use AI-assisted development tools to support implementation and debugging. Fluent in Spanish.
+Senior Software Engineer with 8+ years building backend systems, healthcare integrations, and workflow automation. I work with business teams and external partners to turn operational needs into reliable software. I’m building hands-on skills in applied AI to bring that same experience to AI-powered workflows.
 
 **SKILLS & TRAINING**
 
